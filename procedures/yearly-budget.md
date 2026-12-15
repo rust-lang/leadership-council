@@ -22,7 +22,7 @@ The budget asks should ultimately be collected as individual issues on the LC's 
 
 Each budget ask issue should at least describe an initiative the Project wants to fund, with enough context, as well as the precise amount of money that is requested. If the ask is big or complex, its components can be individually described, each with some requested amount. Ranges can be provided, or different scenarios or priorities, to plan for the fact that not all asks may be fully fundable.
 
-As an example, here are [the budget asks](https://github.com/rust-lang/leadership-council/issues?q=is%3Aissue+state%3Aopen+label%3AT-leadership-council%2CA-budget%2Cbudget-ask) created at the end of 2026.
+As an example, here are [the budget asks](https://github.com/rust-lang/leadership-council/issues?q=is%3Aissue+state%3Aopen+label%3AT-leadership-council+label%3AA-budget+label%3Abudget-ask) created at the end of 2026.
 
 With a couple months to gather and discuss, the Project should now have a full list of concrete items to fund, that the LC can then collect into a dedicated issue, to make the next step easier. The individual budget asks don't need to be FCPed per se at this stage. The collected issue can be FCPed if wanted, but it may not be necessary either, since it's more about record-keeping than decision-making at this stage (no commitment can happen about any of the asks until the final budget is known).
 
